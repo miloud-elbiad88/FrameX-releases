@@ -4,11 +4,11 @@
 **مجانية 100%**: بدون حساب، بدون تسجيل دخول، بدون تفعيل.
 
 ## التحميل
-- الملف المباشر: [FrameX.exe](https://github.com/miloud-elbiad88/FrameX-releases/raw/main/FrameX.exe) (الإصدار 1.8.2، ويندوز 64 بت)
-- شغّله مباشرة، لا يحتاج تثبيت ولا .NET.
+- الملف المباشر: [FrameX-1.8.2.zip](https://github.com/miloud-elbiad88/FrameX-releases/raw/main/FrameX-1.8.2.zip) (ويندوز 64 بت، 45 MB)
+- فك الضغط، ثم افتح المجلد FrameX وشغّل FrameX.exe. لا يحتاج تثبيت ولا .NET.
 - ويندوز قد يعرض تحذير SmartScreen لأن الملف غير موقّع: اضغط «مزيد من المعلومات» ثم «تشغيل على أي حال».
 
-SHA-256: `058d11fd290fc8dea7a8e3256a059da0358c9deddf195fc5834f9d39be7dadf4`
+SHA-256: `a396b5116d3ee8f963e38959918689d0b0a767645448fdfa0a9880e5a2e67eb8`
 
 ## TwinLoop 2.0 (مجاني أيضاً)
 المحاكي الصيني (الأحمر) بجانب GameLoop (الأزرق) بدون أن يحذف أحدهما الآخر.
